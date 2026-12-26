@@ -1,8 +1,3 @@
-#!/usr/bin/env python3
-"""
-ConsoleLang GUI - Universal Terminal-Controlling App
-Supports: Windows, macOS, Linux.
-"""
 
 import hashlib
 import json
